@@ -1,0 +1,5 @@
+# Example: filepath: d:\Code\Github\Python Audio Transcription\requirements.txt
+openai-whisper
+gradio
+# 注意：PyTorch (torch) 是 whisper 的依赖，通常会自动安装。
+# 如果用户遇到问题，可以引导他们根据自己的CUDA版本手动安装PyTorch。

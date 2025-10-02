@@ -1,0 +1,29 @@
+# filepath: d:\Code\Github\Python Audio Transcription\.gitignore
+# 忽略Python缓存
+__pycache__/
+*.pyc
+
+# 忽略IDE和操作系统文件
+.idea/
+.vscode/
+.DS_Store
+
+# 忽略打包生成的文件
+build/
+dist/
+*.spec
+
+# 忽略程序输出目录
+output_files/
+Blog/
+
+# 忽略Python虚拟环境
+venv/
+.venv/
+env/
+.env/
+
+# 忽略大的数据和模型文件
+*.pt
+*.pth
+assets/
